@@ -22,6 +22,28 @@ I create data-driven and AI-powered solutions that turn business problems into a
 
 ---
 
+## Featured Project | EquityLens AI
+
+<div align="center">
+<a href="https://equitylens-ai-2h7rd8qluv3bc8sdqf5cu3.streamlit.app/">
+<img src="assets/equitylens-feature.svg" width="100%" alt="EquityLens AI — financial intelligence and SEC research platform. Click to explore the live website.">
+</a>
+
+<a href="https://equitylens-ai-2h7rd8qluv3bc8sdqf5cu3.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Website-0B1F3A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch EquityLens AI"></a>
+<a href="https://github.com/dhananikeya/equitylens-ai"><img src="https://img.shields.io/badge/Source%20Code-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="EquityLens source code"></a>
+<a href="https://github.com/dhananikeya/equitylens-ai/pull/10"><img src="https://img.shields.io/badge/V2-Under%20Development-0B1F3A?style=for-the-badge" alt="V2 development progress"></a>
+</div>
+
+An independent, free financial research platform covering a **517-company market universe**, with SEC-linked financial analysis, peer comparisons, filing monitoring, macroeconomic context, and educational resources. Designed to make public-company disclosures more accessible without requiring an account or subscription.
+
+**Live stack:** Python · Streamlit · Pandas · SEC EDGAR · GitHub Actions
+
+**V2 development stack:** TypeScript · JavaScript · React · Next.js · Palantir Blueprint · FastAPI · DuckDB · SQL · Playwright
+
+V2 introduces a modular frontend, a financial research API, an embedded analytical database, and a company relationship explorer. The Next.js static build has passed; integration and browser validation are ongoing. Palantir Blueprint is an open-source UI toolkit; Foundry/AIP integration is not yet available.
+
+---
+
 ## About Me
 
 I'm an Information Systems graduate with experience in **business analysis, data analytics, financial services, AI automation, and technology**.
@@ -76,6 +98,21 @@ I enjoy building solutions that combine **business strategy, data, finance, and 
 <img src="https://img.shields.io/badge/Git-0B1F3A?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 
+### Full-Stack & Analytical Engineering (EquityLens V2)
+
+<img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-0B1F3A?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-0B1F3A?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Next.js-0B1F3A?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Streamlit-0B1F3A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/DuckDB-0B1F3A?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB">
+<img src="https://img.shields.io/badge/Palantir%20Blueprint-0B1F3A?style=for-the-badge&logoColor=white" alt="Palantir Blueprint">
+<img src="https://img.shields.io/badge/Playwright-0B1F3A?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
+<img src="https://img.shields.io/badge/GitHub%20Actions-0B1F3A?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+
+*V2 technologies reflect current development and testing, not a completed production migration.*
+
 ### Business & Product
 
 <img src="https://img.shields.io/badge/Business%20Analysis-0B1F3A?style=for-the-badge&logoColor=white" alt="Business Analysis">
@@ -108,7 +145,7 @@ I enjoy building solutions that combine **business strategy, data, finance, and 
 
 ---
 
-## Featured Projects
+## Additional Projects
 
 ### AI Ticket Automation System
 
