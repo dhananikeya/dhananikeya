@@ -34,7 +34,7 @@ I create data-driven and AI-powered solutions that turn business problems into a
 <a href="https://github.com/dhananikeya/equitylens-ai/pull/10"><img src="https://img.shields.io/badge/V2-Under%20Development-0B1F3A?style=for-the-badge" alt="V2 development progress"></a>
 </div>
 
-An independent, free financial research platform covering a **517-company market universe**, with SEC-linked financial analysis, peer comparisons, filing monitoring, macroeconomic context, and educational resources. Designed to make public-company disclosures more accessible without requiring an account or subscription.
+A free financial research platform I founded, developed, and launched, covering a **517-company market universe**, with SEC-linked financial analysis, peer comparisons, filing monitoring, macroeconomic context, and educational resources. Designed to make public-company disclosures more accessible without requiring an account or subscription.
 
 **Live stack:** Python · Streamlit · Pandas · SEC EDGAR · GitHub Actions
 
@@ -125,23 +125,26 @@ I enjoy building solutions that combine **business strategy, data, finance, and 
 
 ## Experience
 
-### Navy Federal Credit Union
-**Program Management Intern, MarTech | Vienna, VA | May 2025 – Aug 2025**
+### Business Analyst Intern | KAAS Solutions
+Chantilly, VA | Sep 2025 – Present
 
-- Conducted workflow analysis across **Marketing, Technology, and Operations**, identifying process bottlenecks, control gaps, and opportunities for operational improvement.
-- Gathered stakeholder requirements and translated business needs into **SOPs, process documentation, workflow diagrams, and implementation recommendations**.
-- Supported the redesign of a **ServiceNow intake process** and helped develop a centralized **SharePoint resource hub** to improve process consistency and access to documentation.
-- Developed dashboards and reporting used to track **120+ operational and performance metrics**, supporting KPI monitoring and data-driven decision-making.
-- Managed and refined approximately **five user stories per sprint in Azure DevOps**, documenting requirements, priorities, dependencies, status, and testable acceptance criteria while supporting sprint planning and backlog refinement.
+- Contributed to government contracting projects involving GDIT and IntelliPoint, supporting model development, business requirements analysis, process documentation, and technical solution development.
+- Developed KPI dashboards and automated reporting solutions supporting 60+ stakeholders, leveraging SQL and Python to validate data, identify operational inefficiencies, and drive process improvements.
+- Supported cross-functional business operations, including website development, financial reporting, accounting, and tax preparation, contributing to both technical and administrative initiatives.
 
-### KAAS Solutions
-**Business Analyst Intern | Chantilly, VA | Sep 2025 – Present**
+### Program Management Intern | Navy Federal Credit Union – MarTech
+Vienna, VA | May 2025 – Aug 2025
 
-- Analyze **business, operational, and financial data** using SQL, Excel, Tableau, and Power BI to identify trends, monitor performance, and support decision-making.
-- Develop dashboards, automated reporting solutions, and analytical tools used by **60+ stakeholders** to track KPIs, financial performance, and operational metrics.
-- Support **financial analysis, budgeting, forecasting, expense tracking, and performance reporting** to help evaluate business performance and resource allocation.
-- Partner with stakeholders to gather requirements, validate data, document business needs, and translate findings into **process improvements and actionable recommendations**.
-- Design and test **AI-powered automation and workflow solutions** using LLMs, data processing, and business rules to streamline repetitive processes and improve efficiency.
+- Supported the ServiceNow Data Authorization Form initiative for third-party users, developing business process documentation and mapping authorization workflows to support process standardization.
+- Designed stakeholder pain point surveys to identify user challenges, assess workflow inefficiencies, and recommend improvements to the data authorization process.
+- Enhanced Power BI and ServiceNow dashboards by developing reporting models and ticket-tracking features, supporting visibility into incoming requests, workflow status, and 120+ operational metrics.
+
+### Business Analyst Intern | Chain Bridge Solutions
+Fairfax, VA | May 2023 – Aug 2023
+
+- Supported government contracting initiatives, including the Joint Surveillance Target Attack Radar System (JSTARS) program, gaining exposure to defense technology and federal program operations.
+- Supported projects involving security clearance management software designed to streamline personnel clearance workflows, improve process efficiency, and expedite administrative processing.
+- Assisted with business analysis and process documentation for government contracting projects, gaining experience with federal requirements and enterprise security management systems.
 
 ---
 
@@ -149,9 +152,9 @@ I enjoy building solutions that combine **business strategy, data, finance, and 
 
 ### AI Ticket Automation System
 
-An end-to-end AI workflow for cleaning, classifying, prioritizing, routing, storing, monitoring, and querying IT service tickets.
+An automated IT service management workflow for ingesting, validating, classifying, prioritizing, routing, and monitoring IT service tickets. The final implementation uses business rules and conditional logic, tested on datasets of up to 2,000 records.
 
-**Technologies:** `n8n` `LLMs` `JavaScript` `Google Sheets` `Google Drive` `Workflow Automation`
+**Technologies:** `n8n` `JavaScript` `Google Sheets` `Google Drive` `Workflow Automation`
 
 <a href="https://github.com/dhananikeya/ai-ticket-automation">
 <img src="https://img.shields.io/badge/View%20Project-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="View AI Ticket Automation Project">
