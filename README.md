@@ -1,26 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3A&height=220&section=header&text=Keya%20Dhanani&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Business%20Analyst%20%7C%20AI%20Automation%20%7C%20Data%20Analytics%20%7C%20FinTech&descSize=18&descAlignY=55&descColor=FFFFFF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3A&height=130&section=header&text=Keya%20Dhanani&fontSize=38&fontColor=FFFFFF&fontAlignY=36" alt="Keya Dhanani"/>
 
-<img src="assets/keya-headshot.jpg" width="180" alt="Keya Dhanani headshot">
+<img src="assets/keya-headshot.jpg" width="130" alt="Keya Dhanani headshot">
 
-### Business Analyst | Founder & Developer of EquityLens AI
+### Business Analyst · Founder & Developer of EquityLens AI
 
-I translate business requirements into enterprise workflows, analytical reporting, and working software products. My experience spans financial services, government contracting, data governance, and financial technology.
+Business analysis, enterprise systems, data analytics and financial technology.<br>
+Experience in financial services, government contracting and product development.
 
-<br>
+<p><a href="https://www.linkedin.com/in/keyadhanani"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp; <a href="RESUME.md"><img src="https://img.shields.io/badge/View%20Resume-0B1F3A?style=flat-square&logo=readthedocs&logoColor=white" alt="View Resume"></a></p>
 
-<a href="https://www.linkedin.com/in/keyadhanani">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-View%20Latest-0B1F3A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View resume"></a>
-
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-0B1F3A?style=for-the-badge&logoColor=white" alt="Open to Opportunities">
+<sub>Open to full-time Business Analyst and related opportunities</sub>
 
 </div>
-
-<br>
 
 ---
 
