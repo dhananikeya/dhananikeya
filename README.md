@@ -4,15 +4,17 @@
 
 <img src="assets/keya-headshot.jpg" width="180" alt="Keya Dhanani headshot">
 
-### Building at the intersection of business, finance, data & AI.
+### Business Analyst | Founder & Developer of EquityLens AI
 
-I create data-driven and AI-powered solutions that turn business problems into automated workflows, analytics, and better decisions.
+I translate business requirements into enterprise workflows, analytical reporting, and working software products. My experience spans financial services, government contracting, data governance, and financial technology.
 
 <br>
 
 <a href="https://www.linkedin.com/in/keyadhanani">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
+
+<a href="RESUME.md"><img src="https://img.shields.io/badge/Resume-View%20Latest-0B1F3A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View resume"></a>
 
 <img src="https://img.shields.io/badge/Open%20to-Opportunities-0B1F3A?style=for-the-badge&logoColor=white" alt="Open to Opportunities">
 
