@@ -75,51 +75,35 @@ I enjoy building solutions that combine **business strategy, data, finance, and 
 
 ---
 
-## Tech Stack
+## Tech Stack & Core Skills
 
-### Data & Analytics
+### Core professional toolkit
 
-<img src="https://img.shields.io/badge/SQL-0B1F3A?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/Excel-0B1F3A?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
-<img src="https://img.shields.io/badge/Tableau-0B1F3A?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
-<img src="https://img.shields.io/badge/Power%20BI-0B1F3A?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI">
+| Area | Tools & technologies |
+| :--- | :--- |
+| **Programming** | <img src="https://img.shields.io/badge/SQL-0B1F3A?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Python-0B1F3A?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-0B1F3A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> |
+| **Data & business intelligence** | <img src="https://img.shields.io/badge/Excel-0B1F3A?style=flat-square&logoColor=white" alt="Excel"> <img src="https://img.shields.io/badge/Power%20BI-0B1F3A?style=flat-square&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-0B1F3A?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"> |
+| **Enterprise systems** | <img src="https://img.shields.io/badge/ServiceNow-0B1F3A?style=flat-square&logoColor=white" alt="ServiceNow"> <img src="https://img.shields.io/badge/Azure%20DevOps-0B1F3A?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps"> <img src="https://img.shields.io/badge/Salesforce-0B1F3A?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce"> <img src="https://img.shields.io/badge/SharePoint-0B1F3A?style=flat-square&logoColor=white" alt="SharePoint"> |
+| **Automation & integration** | <img src="https://img.shields.io/badge/n8n-0B1F3A?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/REST%20APIs-0B1F3A?style=flat-square&logoColor=white" alt="REST APIs"> <img src="https://img.shields.io/badge/Git-0B1F3A?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-0B1F3A?style=flat-square&logo=github&logoColor=white" alt="GitHub"> |
 
-### AI & Automation
+### Business analysis & delivery
 
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-0B1F3A?style=for-the-badge&logoColor=white" alt="Artificial Intelligence">
-<img src="https://img.shields.io/badge/LLMs-0B1F3A?style=for-the-badge&logoColor=white" alt="LLMs">
-<img src="https://img.shields.io/badge/Machine%20Learning-0B1F3A?style=for-the-badge&logoColor=white" alt="Machine Learning">
-<img src="https://img.shields.io/badge/n8n-0B1F3A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-<img src="https://img.shields.io/badge/APIs-0B1F3A?style=for-the-badge&logoColor=white" alt="APIs">
+| Competency | Focus areas |
+| :--- | :--- |
+| Requirements & processes | Requirements gathering · Functional requirements · Process mapping · Gap analysis · SOP development |
+| Project delivery | Stakeholder management · Agile · SDLC · UAT · Workflow optimization |
+| Data & reporting | Data modeling · ETL · KPI reporting · Data validation |
+| Industry knowledge | Government contracting · Data governance · Personnel security workflows · Third-party access management · Financial analysis |
 
-### Programming & Development
+### Product development — EquityLens AI
 
-<img src="https://img.shields.io/badge/Python-0B1F3A?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Git-0B1F3A?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+| Environment | Technologies |
+| :--- | :--- |
+| **Live platform** | <img src="https://img.shields.io/badge/Python-0B1F3A?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-0B1F3A?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Pandas-0B1F3A?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/SEC%20EDGAR-0B1F3A?style=flat-square&logoColor=white" alt="SEC EDGAR"> <img src="https://img.shields.io/badge/GitHub%20Actions-0B1F3A?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> |
+| **V2 frontend** | <img src="https://img.shields.io/badge/TypeScript-0B1F3A?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/React-0B1F3A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Next.js-0B1F3A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/Palantir%20Blueprint-0B1F3A?style=flat-square&logoColor=white" alt="Palantir Blueprint"> |
+| **V2 backend & testing** | <img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/DuckDB-0B1F3A?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB"> <img src="https://img.shields.io/badge/SQL-0B1F3A?style=flat-square&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Playwright-0B1F3A?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"> |
 
-### Full-Stack & Analytical Engineering (EquityLens V2)
-
-<img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-0B1F3A?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-0B1F3A?style=for-the-badge&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Next.js-0B1F3A?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Streamlit-0B1F3A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-<img src="https://img.shields.io/badge/DuckDB-0B1F3A?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB">
-<img src="https://img.shields.io/badge/Palantir%20Blueprint-0B1F3A?style=for-the-badge&logoColor=white" alt="Palantir Blueprint">
-<img src="https://img.shields.io/badge/Playwright-0B1F3A?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
-<img src="https://img.shields.io/badge/GitHub%20Actions-0B1F3A?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-
-*V2 technologies reflect current development and testing, not a completed production migration.*
-
-### Business & Product
-
-<img src="https://img.shields.io/badge/Business%20Analysis-0B1F3A?style=for-the-badge&logoColor=white" alt="Business Analysis">
-<img src="https://img.shields.io/badge/Agile-0B1F3A?style=for-the-badge&logoColor=white" alt="Agile">
-<img src="https://img.shields.io/badge/Requirements%20Gathering-0B1F3A?style=for-the-badge&logoColor=white" alt="Requirements Gathering">
-<img src="https://img.shields.io/badge/Process%20Mapping-0B1F3A?style=for-the-badge&logoColor=white" alt="Process Mapping">
-<img src="https://img.shields.io/badge/Azure%20DevOps-0B1F3A?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps">
+*V2 technologies reflect active development and testing, not a completed production migration. Palantir Blueprint is an open-source UI toolkit, not Foundry/AIP proficiency.*
 
 ---
 
