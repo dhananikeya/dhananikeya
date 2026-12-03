@@ -9,7 +9,7 @@
 Business analysis, enterprise systems, data analytics and financial technology.<br>
 Experience in financial services, government contracting and product development.
 
-<p><a href="https://www.linkedin.com/in/keyadhanani"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp; <a href="RESUME.md"><img src="https://img.shields.io/badge/View%20Resume-0B1F3A?style=flat-square&logo=readthedocs&logoColor=white" alt="View Resume"></a></p>
+<p><a href="https://www.linkedin.com/in/keyadhanani"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>
 
 <sub>Open to full-time Business Analyst and related opportunities</sub>
 
@@ -44,19 +44,6 @@ V2 introduces a modular frontend, a financial research API, an embedded analytic
 I'm an Information Systems graduate with experience in **business analysis, data analytics, financial services, AI automation, and technology**.
 
 I enjoy building solutions that combine **business strategy, data, finance, and artificial intelligence** to solve real-world problems.
-
----
-
-## Resume
-
-<div align="center">
-
-<a href="https://github.com/dhananikeya/dhananikeya/blob/main/RESUME.md">
-<img src="https://img.shields.io/badge/View%20Latest%20Resume-0B1F3A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View Latest Resume">
-</a>
-
-</div>
-
 
 ---
 
